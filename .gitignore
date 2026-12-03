@@ -1,0 +1,23 @@
+# Image datasets (thousands of files) are not tracked; see README "Dataset"
+100x100/
+100x100_new/
+100x100_old/
+input_images/
+output_images/
+new_output/
+working/
+# Local scratch and superseded experiments
+archive/
+# Runtime output of the Flask app
+static/predicted_image.png
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
